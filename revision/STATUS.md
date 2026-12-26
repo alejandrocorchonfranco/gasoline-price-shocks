@@ -1,0 +1,42 @@
+# Estado de la revisión
+
+Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
+
+## Fase A: entorno
+[~] A1 (2026-12-26) Red, claves, R, paquetes, LaTeX y setup script (§3)
+[x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
+
+## Fase B: datos
+[ ] B1 House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
+[ ] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
+[ ] B3 Exposición E1–E4 y covariables de confusión
+[ ] B4 Controles BLS LAUS y BEA reales
+[ ] B5 SPR real
+[ ] B6 Panel, codebook, xlsx e informe de validación
+
+## Fase C: econometría
+[ ] C1 ANALYSIS_PLAN.md (commit antes de estimar)
+[ ] C2a Modelo de referencia, PADD con efecto principal y variación estatal
+[ ] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
+[ ] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
+[ ] C2d Curva de especificación
+[ ] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
+[ ] C4 Código antiguo a code/legacy y README
+
+## Fase D: paper
+[ ] D1 Plan de cambios mínimos, sección por sección (revision/EDIT_PLAN.md)
+[ ] D2.1 Teoría y comentario 1
+[ ] D2.2 Multinivel y comentario 2
+[ ] D2.3 Lenguaje causal e identificación, comentario 3
+[ ] D2.4 Notación, acrónimos y edición, comentario 4
+[ ] D2.5 Confusores, comentario 5
+[ ] D2.6 Efectos principales y marginales, comentario 6
+[ ] D2.7 Abstract, introducción y discusión alineados con los resultados nuevos
+[ ] D2.8 Bibliografía verificada en Crossref
+[ ] D3 Skill wording y control de estilo automático
+[ ] D4 Compilar, latexdiff, reproducibilidad, RESPONSE_TO_REVIEWERS.md y entrega
+
+## Registro
+- 2026-12-26 A2: creado revision/REVIEWS.md a partir de §9 de LOOP_PROMPT.md.
+- 2026-12-26 A1 (parcial): entorno 'gasoline-price-shocks' creado con los 15 hosts; esta sesión ya lo usa. R 4.3.3, texlive, latexmk y latexdiff instalados por apt. Paquetes R: apt para data.table, readxl, httr2, jsonlite, marginaleffects, ggplot2, patchwork, sandwich, lmtest, renv, testthat y writexl; CRAN para fixest, modelsummary y fwildclusterboot.
+- Claves: el usuario no tiene cuentas y no se crean en su nombre. BEA se descarga por bulk (apps.bea.gov/regional/zip/SAINC.zip, sin clave). La API de Census exige clave, así que el ACS se descarga del summary file masivo de www2.census.gov (sin clave). EIA (XLS), FRED (CSV) y BLS (API v1, o download.bls.gov) no necesitan clave.
