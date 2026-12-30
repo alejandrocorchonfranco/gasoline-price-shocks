@@ -1,0 +1,25 @@
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b08301.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: 8e00fc2368dd68705de52b1335475e958d158a7a99246700ef341ad7fd9f378e
+
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b08013.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: b80c57c6c27e36eb0a07624716da846a1f81769b786ce6f4d74de7fc9e599a77
+
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b08201.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: f11342b1ba907f731314f1c3a19aa829abc086eda7c404479943c468f8fa9431
+
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b15003.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: 5a18ff54755f22f8a4c157a3a96ddf9c047ae1961daf8c45d80ef07047339abe
+
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b03002.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: f340c35364966585c3890fe81860f896f3414d7d98c93027970830b051bc60e1
+
+URL: https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-b01003.dat
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: 8b663b4c019a5c173da08c2e0c389a82a393168894c5a31eb39cd4ddc794e82c
+
+Note: ACS 2017-2021 5-year table-based summary file, all geographies (only state rows are used). Not committed to git (about 360 MB); code/R/00_download.R re-downloads them.

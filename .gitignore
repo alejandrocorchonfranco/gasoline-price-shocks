@@ -1,1 +1,3 @@
 data/raw/eia_seds/Complete_SEDS.csv
+data/raw/bea/SAINC.zip
+data/raw/census_acs/*.dat

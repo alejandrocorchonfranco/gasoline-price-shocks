@@ -9,7 +9,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 ## Fase B: datos
 [x] B1 House 1976–2024 (2026 pendiente de decisión del usuario): descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
 [x] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
-[ ] B3 Exposición E1–E4 y covariables de confusión
+[x] B3 Exposición E1–E4 y covariables de confusión
 [ ] B4 Controles BLS LAUS y BEA reales
 [ ] B5 SPR real
 [ ] B6 Panel, codebook, xlsx e informe de validación
@@ -58,3 +58,12 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Pesos de la media ponderada: k = 1 es la semana más reciente. La ecuación (2) del paper rechazado tenía los pesos al revés respecto al código. Hay que corregirla en D2.4.
   - Desviación del plan: FHWA no tiene la serie de impuestos de 1976–1992 ni de 1995–2004 en formato legible. La especificación de variación estatal usará el precio de SEDS (que incluye impuestos); los impuestos quedan como robustez para 2005–2024.
   - code/R/00_download.R descarga lo que no está en git (Complete_SEDS.csv, 86 MB, en .gitignore) y verifica los SHA-256: todo OK.
+- 2026-12-30 B3 hecha. code/R/03_exposure.R genera data/clean/state_exposure.csv (50 estados).
+  - E1: el índice compuesto del paper con datos reales. Componentes: car alone (ACS 2017–21, B08301, sin teletrabajadores), minutos de desplazamiento (B08013/B08301), rural (Census 2010) y vehículos por hogar (B08201, "4 o más" contado como 4). No es predeterminado.
+  - E2: galones per cápita en 1976 (SEDS). E3: gasto en gasolina sobre renta personal en 1976 (SEDS/BEA). Ambos son predeterminados.
+  - E4: primer componente principal de los cuatro componentes de E1.
+  - Covariables: renta per cápita en 1976 (BEA SAINC1), rural, % universitarios y % blancos no hispanos (ACS), peso de la extracción de petróleo y gas en la renta en 1976 (BEA SAINC5S; 3 estados con dato suprimido se ponen a 0 con flag), crudo per cápita en 1976 (SEDS PAPRB), región Census y Sur, y PADD.
+  - Correlaciones: E1–E3 0,66, E2–E3 0,82, E3–renta −0,68 y E1–rural 0,60. Confirma lo que dice el revisor en el comentario 5: la exposición está muy correlacionada con renta y ruralidad.
+  - El car alone real de NY es 0,568, frente al 0,657 escrito a mano en el código antiguo.
+  - Desviación del plan: las estadísticas del Clerk de 1976 son un PDF escaneado sin texto. Para el partidismo base se usa el voto republicano a la Cámara en 1976 (rep_share_1976) en lugar del voto presidencial.
+  - El SAEMP25 del BEA no está en descarga masiva; en su lugar se usan las ganancias del sector petróleo y gas de SAINC5S.

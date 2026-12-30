@@ -1,0 +1,5 @@
+URL: https://apps.bea.gov/regional/zip/SAINC.zip
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: cb28a9a200c71b48e283c4e4e6ef1b18524cb6c1edc31d7b768862c766ff770f
+
+Note: not committed to git (17 MB); code/R/00_download.R re-downloads it. BEA revises this file; a hash mismatch means a newer vintage.

@@ -1,0 +1,4 @@
+URL: https://www2.census.gov/geo/docs/reference/ua/PctUrbanRural_State.xls
+Downloaded: 2026-12-30T11:57:03Z
+SHA256: 545abea5b6a5cb879a56a6c6de3b787757386a60c3c09c7b7eb754978566d59d
+
