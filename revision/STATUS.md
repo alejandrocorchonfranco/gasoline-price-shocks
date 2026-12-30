@@ -20,7 +20,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
 [x] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
 [x] C2d Curva de especificación
-[ ] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
+[x] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
 [ ] C4 Código antiguo a code/legacy y README
 
 ## Fase D: paper
@@ -143,3 +143,13 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
     - M3: mediana −0,10 pp. Ninguno es significativo.
   - Ninguna de las 544 especificaciones es negativa y significativa.
   - Corregido un error en la primera versión del script: tomaba como coeficiente el primero de la tabla, que con controles era d_unemp_12m.
+- 2026-12-30 C3 hecha con code/R/11_outputs.R.
+  - Tablas en output/tables/: 1 descriptivos, 2 principal, 3 confusores, y en el apéndice A1 robustez, A2 exposición y ventanas, A3 inferencia, A4 SPR.
+  - output/macros.tex con 101 macros. Figures/Figure1–3 y FigureA1, en PDF y PNG.
+  - revision/RESULTS_MEMO.md con la elección del modelo y la recomendación del enfoque A (resultado nulo).
+  - Desviaciones:
+    - las tablas se escriben con un writer booktabs propio, porque tinytable 0.20 no carga con modelsummary 2.6 en este entorno (modelsummary se usa con salida dataframe);
+    - SPR con errores Newey-West (13 rezagos);
+    - las tablas compilan con pdflatex.
+  - 00_run_all.R incluye ya los pasos 07 a 11.
+  - **PUNTO DE CONTROL:** loop parado a la espera de que el usuario valide el modelo y el enfoque y diga la revista.
