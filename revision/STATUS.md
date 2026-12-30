@@ -8,7 +8,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 
 ## Fase B: datos
 [x] B1 House 1976–2024 (2026 pendiente de decisión del usuario): descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
-[~] B2 (2026-12-30) Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
+[x] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [ ] B3 Exposición E1–E4 y covariables de confusión
 [ ] B4 Controles BLS LAUS y BEA reales
 [ ] B5 SPR real
@@ -51,3 +51,10 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Versiones del ΔV: (a) todos los distritos; (b) distritos disputados en t, comparados con los disputados en t−4; (c) panel de distritos con `plan` (década de redistritación), que se construirá en B6.
   - Desviación del plan: el test |ΔV_b| ≤ 0,5 no se cumple por causas reales. Son cambios de composición, como AR 1980, donde solo 1 de 4 distritos está disputado. Lo sustituye un test de la firma del error: el sd del swing en años con cambio de presidencia es menor que 1,5 veces el de los demás años. tests/testthat/test_house.R: 10/10 tests pasan.
   - 2026: no está publicado por MEDSL ni por el Clerk. Se ha preguntado al usuario.
+- 2026-12-30 B2 hecha. code/R/02_prices.R genera:
+  - data/clean/gas_election.csv: ventanas de 4, 13 y 26 semanas, ponderada y variación interanual, para el precio nacional EIA (desde 1990) y los cinco PADD (desde 1992); media BLS mayo–octubre de 1976 a 2026; drenaje del SPR en 13 semanas; versiones reales en dólares de 2024 (CPI-U).
+  - data/clean/weekly_energy.csv, gas_state_year.csv (SEDS 1960–2024: precio estatal en $/gal con impuestos, galones y gasto per cápita) y state_gas_tax.csv (FHWA MF-205: solo 1993, 1994 y 2005–2024).
+  - Validación: EIA semanal frente a BLS mensual en 436 meses solapados, correlación 0,9989 y diferencia media −0,039 $. Justifica usar BLS como serie homogénea para 1976–2024.
+  - Pesos de la media ponderada: k = 1 es la semana más reciente. La ecuación (2) del paper rechazado tenía los pesos al revés respecto al código. Hay que corregirla en D2.4.
+  - Desviación del plan: FHWA no tiene la serie de impuestos de 1976–1992 ni de 1995–2004 en formato legible. La especificación de variación estatal usará el precio de SEDS (que incluye impuestos); los impuestos quedan como robustez para 2005–2024.
+  - code/R/00_download.R descarga lo que no está en git (Complete_SEDS.csv, 86 MB, en .gitignore) y verifica los SHA-256: todo OK.

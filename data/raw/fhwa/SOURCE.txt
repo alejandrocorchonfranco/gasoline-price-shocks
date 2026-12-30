@@ -1,0 +1,17 @@
+URL: https://www.fhwa.dot.gov/policyinformation/statistics/2022/xls/mf205.xlsx
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: 3ba6f96e8614c64cf7cde33a01d75b3b94d08b00606952492f003864a9d20d17
+
+URL: https://www.fhwa.dot.gov/policyinformation/statistics/2023/xls/mf205.xlsx
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: 04c19d98cbaf9a27258a3817882b9b00eef9a3b0b6961ffcb7d3c07122b4d2df
+
+URL: https://www.fhwa.dot.gov/policyinformation/statistics/2024/xls/mf205.xlsx
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: 0de97b0120353a456f6b1558c60bf051cebe4506dde9d9d39fe8981f0512eebb
+
+URL: https://www.fhwa.dot.gov/policyinformation/statistics/2022/xls/mf121t.xlsx
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: fffdc757d0a1f0f97dc8b00162f5dd687c16da4709a2d0c1944c4a719d221195
+
+Note: MF-205 covers 1993, 1994 and 2005-2024 only.

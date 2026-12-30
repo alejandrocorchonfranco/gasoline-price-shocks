@@ -1,0 +1,9 @@
+URL: https://www.eia.gov/state/seds/CDF/Complete_SEDS.csv
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: f541facb1d1ab1cdb1ca564700c1a27fa09e0a153f5be16341582198d143e654
+
+URL: https://www.eia.gov/state/seds/CDF/Codes_and_Descriptions.xlsx
+Downloaded: 2026-12-30T11:52:17Z
+SHA256: c34324b0ae9c793b45261a1377a2d4fb1ad002d27b54195329bed6514897169f
+
+Note: Complete_SEDS.csv (86 MB, Data_Status 2024F) is not committed to git; code/R/00_download.R re-downloads it. Check the SHA256 above.
