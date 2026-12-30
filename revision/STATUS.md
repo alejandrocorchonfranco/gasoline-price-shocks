@@ -15,7 +15,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] B6 Panel, codebook, xlsx e informe de validación
 
 ## Fase C: econometría
-[ ] C1 ANALYSIS_PLAN.md (commit antes de estimar)
+[x] C1 ANALYSIS_PLAN.md (commit antes de estimar)
 [ ] C2a Modelo de referencia, PADD con efecto principal y variación estatal
 [ ] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
 [ ] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
@@ -92,3 +92,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - En 01_house.R, 2026 tiene `plan` propio por los redistritajes de 2025–26, así que no entra en el panel de distritos (c).
   - Panel estatal: 1.200 filas (600 de midterms, 12 ciclos de 1982 a 2026). 2026 no tiene inc_growth (el BEA aún no lo ha publicado); se tratará en C1.
   - Se propone que la muestra principal llegue a 2024 y que 2026 entre como robustez marcada como no oficial. Decisión en C1.
+- 2026-12-30 C1 hecha: revision/ANALYSIS_PLAN.md subido antes de estimar.
+  - Modelo preferido según los criterios: M3, el cambio del precio estatal SEDS con efectos fijos de estado y año. M1, el nacional × exposición, queda como referencia.
+  - Exposición preferida: E3, el gasto en gasolina sobre la renta en 1976. Variable dependiente preferida: swing_a. Muestra principal: midterms 1982–2022; 2026 como robustez.
+  - El plan deja constancia de los resultados que ya se vieron en el diagnóstico.
