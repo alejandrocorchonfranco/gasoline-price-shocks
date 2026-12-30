@@ -12,7 +12,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] B3 Exposición E1–E4 y covariables de confusión
 [x] B4 Controles BLS LAUS y BEA reales
 [x] B5 SPR real
-[ ] B6 Panel, codebook, xlsx e informe de validación
+[x] B6 Panel, codebook, xlsx e informe de validación
 
 ## Fase C: econometría
 [ ] C1 ANALYSIS_PLAN.md (commit antes de estimar)
@@ -73,3 +73,14 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Inflación regional: CPI-U de la región Census, variación interanual de septiembre u octubre. Antes de 1987 la serie es bimestral o trimestral, pero uno de esos dos meses siempre está.
   - Sustituye los controles simulados (media nacional más ruido) del código rechazado.
 - 2026-12-30 B5 hecha. El SPR real de la EIA (WCSSTUS1) está en data/clean/weekly_energy.csv: 2.308 semanas, del 20-08-1982 al 18-12-2026, con 4 huecos de 2 a 4 semanas. El drenaje de las 13 semanas previas a cada elección está en gas_election.csv. Se ha eliminado la serie calibrada anterior a 1982. Las regresiones del SPR se rehacen en C2 y se decide entonces si pasan a un apéndice.
+- 2026-12-30 B6 hecha. Fase B de datos cerrada.
+  - code/R/05_panel.R genera data/clean/panel_state.csv: 1.150 filas, 550 de midterms (11 ciclos, 1982–2022) y 600 de presidenciales (12 ciclos, 1980–2024). También panel_district.csv (versión c, 4.418 distrito-años) y output/corchon_gasoline_elections_data.xlsx.
+  - data/CODEBOOK.md describe todas las variables.
+  - revision/DATA_VALIDATION.md (code/R/06_validation.R):
+    - 435 distritos cada año;
+    - Clerk 2024 idéntico al recuento nacional;
+    - Clerk 2022 frente a MEDSL coincide salvo ME-2;
+    - 10 de 10 estado-años recalculados desde el archivo crudo coinciden;
+    - la cuota D nacional por año es coherente (0,465 en 1994, 0,541 en 2006, 0,544 en 2018).
+  - code/R/00_run_all.R ejecuta todo el pipeline y los tests (10/10). Una segunda ejecución deja data/clean byte a byte igual.
+  - Los precios PADD y semanales EIA solo existen desde 1992 y 1990. Antes de 1992 se usa bls_6m.
