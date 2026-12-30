@@ -16,7 +16,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 
 ## Fase C: econometría
 [x] C1 ANALYSIS_PLAN.md (commit antes de estimar)
-[ ] C2a Modelo de referencia, PADD con efecto principal y variación estatal
+[x] C2a Modelo de referencia, PADD con efecto principal y variación estatal
 [ ] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
 [ ] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
 [ ] C2d Curva de especificación
@@ -96,3 +96,12 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Modelo preferido según los criterios: M3, el cambio del precio estatal SEDS con efectos fijos de estado y año. M1, el nacional × exposición, queda como referencia.
   - Exposición preferida: E3, el gasto en gasolina sobre la renta en 1976. Variable dependiente preferida: swing_a. Muestra principal: midterms 1982–2022; 2026 como robustez.
   - El plan deja constancia de los resultados que ya se vieron en el diagnóstico.
+- 2026-12-30 C2a hecha con code/R/07_main.R; resultados en output/estimates/main.{rds,csv}. Errores agrupados por estado; muestras hasta 2024.
+  - Midterms, 1982–2022:
+    - M1, nacional × E3: β = +0,0058 (EE 0,0047; p = 0,22). Coincide con el diagnóstico.
+    - M2, PADD (1994–2022): interacción +0,0072 (p = 0,15); efecto principal +0,015 (p = 0,52).
+    - M3, Δln del precio estatal: θ = +0,278 (EE 0,104; p = 0,010). El signo es POSITIVO: si el precio del estado sube un 10 % más que en el resto, el partido del presidente gana 2,8 pp. Dentro de un año, la desviación típica de ΔlnP es solo 0,038, así que una desviación típica equivale a ≈ +1,0 pp.
+    - M3b: interacción con E3 −0,0006 (p = 0,97).
+  - Presidenciales: todo es nulo. M1 +0,0003 (p = 0,95); M3 −0,048 (p = 0,63); M3b, interacción +0,022 (p = 0,10).
+  - Ningún resultado es compatible con un castigo al presidente por la gasolina. El θ positivo de M3 en midterms no se ajusta a la teoría. Puede deberse a que el precio relativo del estado sube con los impuestos estatales o con los shocks de los estados productores. La robustez de C2b (excluir productores, región × año, tendencias) y la aleatorización de C2c dirán si aguanta. El preferido no cambia: los criterios son previos.
+  - Desviación de nombres: estimación principal en 07_main.R. La curva de especificación irá en 10_spec_curve.R, no en 07.
