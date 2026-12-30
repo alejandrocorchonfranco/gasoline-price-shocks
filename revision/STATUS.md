@@ -18,7 +18,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] C1 ANALYSIS_PLAN.md (commit antes de estimar)
 [x] C2a Modelo de referencia, PADD con efecto principal y variación estatal
 [x] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
-[ ] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
+[x] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
 [ ] C2d Curva de especificación
 [ ] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
 [ ] C4 Código antiguo a code/legacy y README
@@ -118,3 +118,17 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
     - Con 2026: 0,0057 (p = 0,24).
   - **Presidenciales:** todo nulo y en torno a cero, salvo E2 (0,006; p = 0,049), las subidas en M1 (0,008; p = 0,04) y la versión (c) en M1. Ninguno es negativo y significativo.
   - **Para el memo:** ninguna de las 103 estimaciones apoya el castigo, que exige un signo negativo. Donde hay señal, el signo es el contrario: con la gasolina cara, el partido del presidente obtiene un resultado algo mejor en los estados más expuestos o donde el precio sube más. La inferencia de C2c decidirá si esto sobrevive con pocos ciclos.
+- 2026-12-30 C2c hecha con code/R/09_inference.R (unos 10 minutos); resultados en output/estimates/inference.csv y equality.csv.
+  - **M1 en midterms:** β = 0,0058.
+    - Valores p: 0,22 agrupado por estado, 0,24 en dos dimensiones, 0,24 con el wild bootstrap Webb y 0,24 en la aleatorización del precio entre años.
+    - IC del bootstrap: [−0,004; 0,016].
+    - MDE: 0,013 (por dólar y por desviación típica de E3). El estudio podría detectar un efecto de 1,3 pp por dólar en un estado una desviación típica más expuesto, y lo descarta en la dirección del castigo: el IC de castigo empieza en −0,004.
+  - **M3 en midterms:** θ = 0,278.
+    - Valores p: 0,010 por estado, 0,043 en dos dimensiones, 0,015 con el bootstrap y 0,009 en la aleatorización dentro de cada año.
+    - IC del bootstrap: [0,05; 0,50].
+    - MDE: 0,29, que con una desviación típica dentro del año de 0,038 equivale a ≈ 1,1 pp.
+  - **Presidenciales:** M1 p ≈ 0,95 con todos los métodos; M3 p ≈ 0,60–0,64.
+  - **Test de igualdad** (modelo apilado, errores por estado):
+    - M1: diferencia 0,0055 (F = 0,60; p = 0,44).
+    - M3: diferencia 0,325 (F = 3,81; p = 0,057).
+    - Este F lo calcula el código. Sustituye al F = 0,12 de la versión rechazada, que no lo calculaba.
