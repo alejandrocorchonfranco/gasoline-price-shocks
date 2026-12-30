@@ -19,7 +19,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] C2a Modelo de referencia, PADD con efecto principal y variación estatal
 [x] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
 [x] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
-[ ] C2d Curva de especificación
+[x] C2d Curva de especificación
 [ ] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
 [ ] C4 Código antiguo a code/legacy y README
 
@@ -132,3 +132,14 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
     - M1: diferencia 0,0055 (F = 0,60; p = 0,44).
     - M3: diferencia 0,325 (F = 3,81; p = 0,057).
     - Este F lo calcula el código. Sustituye al F = 0,12 de la versión rechazada, que no lo calculaba.
+- 2026-12-30 C2d hecha con code/R/10_spec_curve.R. Resultados en output/estimates/spec_curve.csv; figura en Figures/FigureA1_spec_curve.{pdf,png}.
+  - 272 especificaciones por muestra: 256 de M1 (exposición × ventana × variable dependiente × controles × efectos fijos × tendencias) y 16 de M3.
+  - Los efectos se expresan en puntos de voto. En M1, por dólar y por desviación típica de E. En M3, por desviación típica dentro del año de ΔlnP.
+  - Midterms:
+    - M1: mediana +0,33 pp (p10 −0,23; p90 +0,78). El 18 % de los coeficientes son negativos, ninguno significativo; el 4 % son positivos y significativos.
+    - M3: mediana +0,79 pp. Todos positivos; el 31 % son significativos.
+  - Presidenciales:
+    - M1: mediana +0,36 pp. El 38 % son negativos, ninguno significativo; el 12 % son positivos y significativos.
+    - M3: mediana −0,10 pp. Ninguno es significativo.
+  - Ninguna de las 544 especificaciones es negativa y significativa.
+  - Corregido un error en la primera versión del script: tomaba como coeficiente el primero de la tabla, que con controles era d_unemp_12m.
