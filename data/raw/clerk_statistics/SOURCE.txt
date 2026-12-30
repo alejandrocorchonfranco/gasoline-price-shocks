@@ -1,0 +1,8 @@
+URL: https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf
+Downloaded: 2026-12-30T11:43:56Z
+SHA256: d4ba800fc17135b616ae556c92861080ab962d95916ace34b546c5aac824aec4
+
+URL: https://clerk.house.gov/member_info/electionInfo/2022/statistics2022.pdf
+Downloaded: 2026-12-30T11:43:56Z
+SHA256: ef9b8cefcc44bebbdc4928bf346b50e00a72dd3bb54a71ed93ec60d4ebf47690
+

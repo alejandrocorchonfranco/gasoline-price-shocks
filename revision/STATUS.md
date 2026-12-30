@@ -7,7 +7,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
 
 ## Fase B: datos
-[!] B1 (2026-12-30) House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
+[x] B1 House 1976–2024 (2026 pendiente de decisión del usuario): descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
 [~] B2 (2026-12-30) Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [ ] B3 Exposición E1–E4 y covariables de confusión
 [ ] B4 Controles BLS LAUS y BEA reales
@@ -43,3 +43,11 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 - 2026-12-30 A1 terminada. Setup script guardado en el entorno 'gasoline-price-shocks' (aprobado por el usuario). Queda sin probar hasta que arranque una sesión nueva en ese entorno. fwildclusterboot 0.14.3 y summclust se instalan desde GitHub (s3alfisc) porque ya no están en CRAN. Versiones en code/R/PACKAGE_VERSIONS.txt. El renv.lock se generará en C4, cuando exista el código R (renv::snapshot detecta los paquetes usados).
 - 2026-12-30 B1 BLOQUEADA. dataverse.harvard.edu devuelve 429 a todas las peticiones (6 intentos en unos 21 minutos). El clasificador de permisos rechazó descargar la réplica de MEDSL de TidyTuesday (1976–2022) y las estadísticas del Clerk (2024, 2022). Necesita autorización del usuario. 2026 no está publicado ni en MEDSL (llega a 2024) ni en el Clerk (solo statistics2024.pdf).
 - 2026-12-30 B2 (parcial): descargados los XLS semanales de EIA (nacional y PADD R10–R50), el SPR de EIA y, de FRED, APU000074714, CPIAUCSL, el CPI regional (CUUR0100–0400SA0) y GASREGW. Cada carpeta tiene su SOURCE.txt. Pendientes: SEDS estatal, FHWA MF-121T y la limpieza en R.
+- 2026-12-30 B1 hecha para 1976–2024. El usuario autorizó descargar la réplica de MEDSL de TidyTuesday (1976–2022, versión 20230706) y las estadísticas del Clerk (2022 y 2024).
+  - code/R/lib_clerk.R: parser de los PDF del Clerk. code/R/01_house.R: limpieza. Salidas: data/clean/house_district.csv (10.875 filas, 435 distritos cada año), house_state.csv y validation_clerk2022_vs_medsl.csv.
+  - Medida de voto: votos de las líneas D y R, sin fusiones ni write-ins. El DFL de Minnesota y el NPL de Dakota del Norte cuentan como D; el código original los excluía (otro error de la versión rechazada).
+  - Validación: el Clerk 2022 coincide con MEDSL 2022 en 434 de 435 distritos (gap < 0,01 pp). El restante es ME-2, donde MEDSL pega la nota al pie a los votos; corregido con la tabla de recapitulación del Clerk. Los totales nacionales del Clerk 2024 coinciden exactamente (R 74.390.864; D 70.571.330).
+  - TX 1996 (13 distritos) y TX 2006 (4): elecciones de noviembre ordenadas por tribunales, que MEDSL codifica como especiales. Se usa la vuelta de noviembre.
+  - Versiones del ΔV: (a) todos los distritos; (b) distritos disputados en t, comparados con los disputados en t−4; (c) panel de distritos con `plan` (década de redistritación), que se construirá en B6.
+  - Desviación del plan: el test |ΔV_b| ≤ 0,5 no se cumple por causas reales. Son cambios de composición, como AR 1980, donde solo 1 de 4 distritos está disputado. Lo sustituye un test de la firma del error: el sd del swing en años con cambio de presidencia es menor que 1,5 veces el de los demás años. tests/testthat/test_house.R: 10/10 tests pasan.
+  - 2026: no está publicado por MEDSL ni por el Clerk. Se ha preguntado al usuario.
