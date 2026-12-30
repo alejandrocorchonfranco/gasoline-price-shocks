@@ -3,7 +3,7 @@
 Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 
 ## Fase A: entorno
-[~] A1 (2026-12-26) Red, claves, R, paquetes, LaTeX y setup script (§3)
+[x] A1 Red, claves, R, paquetes, LaTeX y setup script (§3)
 [x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
 
 ## Fase B: datos
@@ -40,3 +40,4 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 - 2026-12-26 A2: creado revision/REVIEWS.md a partir de §9 de LOOP_PROMPT.md.
 - 2026-12-26 A1 (parcial): entorno 'gasoline-price-shocks' creado con los 15 hosts; esta sesión ya lo usa. R 4.3.3, texlive, latexmk y latexdiff instalados por apt. Paquetes R: apt para data.table, readxl, httr2, jsonlite, marginaleffects, ggplot2, patchwork, sandwich, lmtest, renv, testthat y writexl; CRAN para fixest, modelsummary y fwildclusterboot.
 - Claves: el usuario no tiene cuentas y no se crean en su nombre. BEA se descarga por bulk (apps.bea.gov/regional/zip/SAINC.zip, sin clave). La API de Census exige clave, así que el ACS se descarga del summary file masivo de www2.census.gov (sin clave). EIA (XLS), FRED (CSV) y BLS (API v1, o download.bls.gov) no necesitan clave.
+- 2026-12-30 A1 terminada. Setup script guardado en el entorno 'gasoline-price-shocks' (aprobado por el usuario). Queda sin probar hasta que arranque una sesión nueva en ese entorno. fwildclusterboot 0.14.3 y summclust se instalan desde GitHub (s3alfisc) porque ya no están en CRAN. Versiones en code/R/PACKAGE_VERSIONS.txt. El renv.lock se generará en C4, cuando exista el código R (renv::snapshot detecta los paquetes usados).

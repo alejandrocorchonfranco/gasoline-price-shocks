@@ -1,0 +1,18 @@
+R version 4.3.3 (2024-02-29)
+fixest 0.14.2
+fwildclusterboot 0.14.3
+summclust 0.7.0
+modelsummary 2.6.0
+tinytable 0.20.0
+marginaleffects 0.18.0
+data.table 1.18.6.1
+readxl 1.4.3
+httr2 1.0.0
+jsonlite 1.8.8
+ggplot2 3.4.4
+patchwork 1.2.0
+sandwich 3.1.0
+lmtest 0.9.40
+renv 1.0.3
+testthat 3.2.1
+writexl 1.5.0
