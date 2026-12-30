@@ -17,6 +17,8 @@ recs[, file := basename(sub("\\?.*$", "", url))]
 recs[grepl("fredgraph", url), file := paste0(sub(".*id=", "", url), ".csv")]
 recs[grepl("fhwa.dot.gov", url), file := sub("^(.*)\\.xlsx$", "\\1", file)]
 recs[grepl("fhwa.dot.gov", url), file := paste0(file, "_", sub(".*/statistics/(\\d{4})/.*", "\\1", url), ".xlsx")]
+# The 2026 House snapshot is a frozen copy of a live endpoint, committed to git.
+recs[grepl("amazonlightsail", url), file := "national.json"]
 recs[, path := file.path(dir, file)]
 
 sha256 <- function(p) sub(" .*", "", system2("sha256sum", shQuote(p), stdout = TRUE))

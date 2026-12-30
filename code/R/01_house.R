@@ -15,7 +15,7 @@ dir.create("data/clean", showWarnings = FALSE)
 PRES_IS_DEM <- c(`1976`=0, `1978`=1, `1980`=1, `1982`=0, `1984`=0, `1986`=0, `1988`=0,
                  `1990`=0, `1992`=0, `1994`=1, `1996`=1, `1998`=1, `2000`=1, `2002`=0,
                  `2004`=0, `2006`=0, `2008`=0, `2010`=1, `2012`=1, `2014`=1, `2016`=1,
-                 `2018`=0, `2020`=0, `2022`=1, `2024`=1)
+                 `2018`=0, `2020`=0, `2022`=1, `2024`=1, `2026`=0)
 
 # ── MEDSL 1976–2022 ───────────────────────────────────────────────────────────
 h0 <- fread("data/raw/medsl_house_tidytuesday/house.csv")[state_po %in% STATE_NAMES]
@@ -68,8 +68,11 @@ message(sprintf("Clerk vs MEDSL 2022: %d districts, %d with share gap > 0.1 pp, 
                 nrow(v), sum(v$gap > 0.001, na.rm = TRUE), max(v$gap, na.rm = TRUE)))
 
 c24[, source := "Clerk"]
+# 2026: third-party compilation of state results (see 01b_house2026.R).
+h26 <- fread("data/clean/house_district_2026.csv")
 dist <- rbind(medsl[, .(year, state_po, district, D, R, nD, nR, source)],
-              c24[, .(year, state_po, district, D, R, nD, nR, source)])
+              c24[, .(year, state_po, district, D, R, nD, nR, source)],
+              h26[, .(year, state_po, district, D, R, nD, nR, source)])
 dist[, is_midterm := as.integer(year %% 4 == 2)]
 dist[, pres_is_dem := PRES_IS_DEM[as.character(year)]]
 # Contested: both major parties on the ballot with real vote counts
@@ -78,7 +81,9 @@ dist[, contested := as.integer(D > 10 & R > 10)]
 dist[, dem_share := fifelse(D + R > 0, D / (D + R), NA_real_)]
 # Redistricting plan: decade, so that district numbers are comparable within plan.
 dist[, plan := fifelse(year <= 1980, "1972", fifelse(year <= 1990, "1982", fifelse(year <= 2000, "1992",
-              fifelse(year <= 2010, "2002", fifelse(year <= 2020, "2012", "2022")))))]
+              fifelse(year <= 2010, "2002", fifelse(year <= 2020, "2012", fifelse(year <= 2024, "2022", "2026"))))))]
+# 2026 gets its own plan: several states redrew districts in 2025–26, so 2026
+# district numbers are not matched to 2022.
 setorder(dist, state_po, district, year)
 fwrite(dist, "data/clean/house_district.csv")
 

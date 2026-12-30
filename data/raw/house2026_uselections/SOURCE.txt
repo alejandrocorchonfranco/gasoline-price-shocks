@@ -1,0 +1,5 @@
+URL: https://us-elections.amazonlightsail.com/api/national
+Downloaded: 2026-12-30T12:43:46Z
+SHA256: ead65980a38d6321a1184468116b76fe65b2e0ad4422e7fd77a08dc1a2405f22
+Repository: https://github.com/Naman4561/us-election-results-pipeline (commit 8e8d921f088d14c1b4161fbd7e4a8096bc98b6c1, 2026-12-24)
+Notes: Third-party compilation of 2026 general election results from state and county election offices, chosen by the author on 2026-12-30 because MEDSL and the Clerk of the House have not published 2026. Not an official source. At download, 47 states were published as official and 3 (IN, MT, NH) as unofficial. Each state's own source URL and raw-file SHA-256 are kept in data/clean/house_district_2026.csv. The endpoint changes over time; this file is the frozen snapshot used.

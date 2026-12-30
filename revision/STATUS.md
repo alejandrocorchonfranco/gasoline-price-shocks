@@ -7,7 +7,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
 
 ## Fase B: datos
-[x] B1 House 1976–2024 (2026 pendiente de decisión del usuario): descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
+[x] B1 House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
 [x] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [x] B3 Exposición E1–E4 y covariables de confusión
 [x] B4 Controles BLS LAUS y BEA reales
@@ -84,3 +84,11 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
     - la cuota D nacional por año es coherente (0,465 en 1994, 0,541 en 2006, 0,544 en 2018).
   - code/R/00_run_all.R ejecuta todo el pipeline y los tests (10/10). Una segunda ejecución deja data/clean byte a byte igual.
   - Los precios PADD y semanales EIA solo existen desde 1992 y 1990. Antes de 1992 se usa bls_6m.
+- 2026-12-30 B1, ampliación a 2026. El usuario pidió una fuente distinta del Clerk y eligió un repositorio de GitHub (opción desaconsejada frente a Wikipedia o los Secretarios de Estado).
+  - El repositorio Naman4561/us-election-results-pipeline solo trae código. Los resultados se leen de su API pública (us-elections.amazonlightsail.com/api/national), host que el usuario aprobó añadir al entorno. Su código no se ha ejecutado.
+  - Snapshot congelado en data/raw/house2026_uselections/national.json. A la fecha de descarga hay 47 estados oficiales y 3 provisionales (IN, MT, NH). Cada estado lleva la URL de su fuente oficial y el hash del archivo original.
+  - code/R/01b_house2026.R genera house_district_2026.csv: 435 distritos. FL-10 no estaba en la papeleta; se descartan las segundas vueltas de LA-5 y LA-6 de diciembre. Se usa la clasificación DEM/REP del propio repositorio, que en CT suma las líneas de fusión de cada candidato (pequeña diferencia de definición con años anteriores).
+  - Voto nacional 2026: D 67.320.506, R 50.332.203 (cuota D 0,572). Swing mediano del partido de la oposición +8,3 pp. Alaska queda en 0,14 D por un independiente con 119.899 votos.
+  - En 01_house.R, 2026 tiene `plan` propio por los redistritajes de 2025–26, así que no entra en el panel de distritos (c).
+  - Panel estatal: 1.200 filas (600 de midterms, 12 ciclos de 1982 a 2026). 2026 no tiene inc_growth (el BEA aún no lo ha publicado); se tratará en C1.
+  - Se propone que la muestra principal llegue a 2024 y que 2026 entre como robustez marcada como no oficial. Decisión en C1.

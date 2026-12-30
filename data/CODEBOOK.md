@@ -6,7 +6,7 @@ The old files `data/panel_main.csv` and `data/weekly_energy.csv` come from the r
 
 ## data/clean/panel_state.csv — state × election year
 
-One row per state and election, 1980–2024: 550 midterm rows (1982–2022) and 600 presidential rows (1980–2024). A row requires an election of the same type four years earlier.
+One row per state and election, 1980–2026: 600 midterm rows (1982–2026) and 600 presidential rows (1980–2024). A row requires an election of the same type four years earlier.
 
 | Variable | Definition | Source |
 |---|---|---|
@@ -16,7 +16,7 @@ One row per state and election, 1980–2024: 550 midterm rows (1982–2022) and 
 | `pres_is_dem` | 1 if the sitting president on election day is a Democrat | — |
 | `pres_switch` | 1 if the president's party differs from the one four years earlier | — |
 | `n_dist`, `n_cont` | House districts in the state; districts contested by both parties (D and R each > 10 votes) | MEDSL, Clerk |
-| `D_all`, `R_all` | Votes on Democratic and Republican ballot lines, all districts. Fusion lines (e.g. Working Families, Conservative) and write-ins excluded. Democratic includes DFL (MN) and Democratic-NPL (ND) | MEDSL 1976–2022; Clerk 2024 |
+| `D_all`, `R_all` | Votes on Democratic and Republican ballot lines, all districts. Fusion lines (e.g. Working Families, Conservative) and write-ins excluded. Democratic includes DFL (MN) and Democratic-NPL (ND) | MEDSL 1976–2022; Clerk 2024; us-elections pipeline 2026 (third-party compilation of state results, 3 states unofficial) |
 | `dem_share_all` | D_all / (D_all + R_all) | — |
 | `dem_share_all_lag` | Same, election of the same type four years earlier | — |
 | `swing_a` | Dependent variable, version (a): s_t × (dem_share_all − dem_share_all_lag), with s_t = +1 if the president at t is a Democrat and −1 otherwise. Change in the two-party share of the party holding the White House at t, same party in both years | — |
@@ -64,7 +64,8 @@ House districts contested by both parties in t and t−4, with t and t−4 in th
 
 | File | Content |
 |---|---|
-| `house_district.csv` | Votes by district and year, 1976–2024, with `contested`, `plan` and `source` |
+| `house_district.csv` | Votes by district and year, 1976–2026, with `contested`, `plan` and `source`. 2026 has its own `plan` because several states redrew districts in 2025–26 |
+| `house_district_2026.csv` | 2026 district totals from the us-elections pipeline snapshot, with each state's status (official/unofficial), source URL and raw-file SHA-256 |
 | `house_state.csv` | State aggregates and both swing versions, plus the definition of the rejected paper (`swing_old`) kept for the tests |
 | `gas_election.csv` | All price windows by election year, 1976–2026 |
 | `gas_state_year.csv` | SEDS state-year price, consumption and expenditure, 1960–2024 |

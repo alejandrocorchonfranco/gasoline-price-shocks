@@ -1,6 +1,6 @@
 # 00_run_all.R — full pipeline. Run from the repository root:
 #   Rscript code/R/00_run_all.R
-steps <- c("00_download.R", "01_house.R", "02_prices.R", "03_exposure.R", "04_controls.R",
+steps <- c("00_download.R", "01b_house2026.R", "01_house.R", "02_prices.R", "03_exposure.R", "04_controls.R",
            "05_panel.R", "06_validation.R")
 for (s in steps) {
   message("\n=== ", s, " ===")
