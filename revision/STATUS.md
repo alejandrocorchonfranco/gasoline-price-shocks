@@ -11,7 +11,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [x] B3 Exposición E1–E4 y covariables de confusión
 [x] B4 Controles BLS LAUS y BEA reales
-[ ] B5 SPR real
+[x] B5 SPR real
 [ ] B6 Panel, codebook, xlsx e informe de validación
 
 ## Fase C: econometría
@@ -72,3 +72,4 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Renta: crecimiento real de la renta personal per cápita del BEA SAINC1, deflactada con el CPI-U, en el año electoral y en el anterior. 2026 aún no está publicado.
   - Inflación regional: CPI-U de la región Census, variación interanual de septiembre u octubre. Antes de 1987 la serie es bimestral o trimestral, pero uno de esos dos meses siempre está.
   - Sustituye los controles simulados (media nacional más ruido) del código rechazado.
+- 2026-12-30 B5 hecha. El SPR real de la EIA (WCSSTUS1) está en data/clean/weekly_energy.csv: 2.308 semanas, del 20-08-1982 al 18-12-2026, con 4 huecos de 2 a 4 semanas. El drenaje de las 13 semanas previas a cada elección está en gas_election.csv. Se ha eliminado la serie calibrada anterior a 1982. Las regresiones del SPR se rehacen en C2 y se decide entonces si pasan a un apéndice.
