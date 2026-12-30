@@ -1,0 +1,201 @@
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ALUR
+Downloaded: 2026-12-30T11:59:12Z
+SHA256: a22876010ad852aeb222269158b09242ef1ac65df11a2e9545a6ff36f50aa46d
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=AKUR
+Downloaded: 2026-12-30T11:59:15Z
+SHA256: 183180cacb7cb99c0a9d898070aa6aab7801cfb76fbaec92d278ddb7d380a5ba
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=AZUR
+Downloaded: 2026-12-30T11:59:18Z
+SHA256: f869174892265ab95987ffc0e153a8706e9787427e749c9edfb8500ff56b44de
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ARUR
+Downloaded: 2026-12-30T11:59:20Z
+SHA256: 4c001ee3e1f38a00cde5c9b35a46952117864f9683533a5cde06e834420e309f
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CAUR
+Downloaded: 2026-12-30T11:59:23Z
+SHA256: 25e077db7ff2f374dcbb14dff5f9937fc0e39ed0ba3168e3269bb451d8188ce1
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=COUR
+Downloaded: 2026-12-30T11:59:25Z
+SHA256: 4ca3356de640ad827ba57e1dddbe5c3caaea0558dc072a89851b484cb0975f49
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTUR
+Downloaded: 2026-12-30T11:59:27Z
+SHA256: 948b7f0d927fcdc63ad4528280d07be5254f5dfabfc3b62bb11dfa61476f8400
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEUR
+Downloaded: 2026-12-30T11:59:29Z
+SHA256: f04c9b109d7cee4be9997bfa45f3425b85e4d1d411d8fd55aca43373db7de7fc
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FLUR
+Downloaded: 2026-12-30T11:59:32Z
+SHA256: 1655369bd323dc0d8769f1e5cf4dc44b0a0dd77c57d1419ba609bae1fe51614d
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GAUR
+Downloaded: 2026-12-30T11:59:35Z
+SHA256: c2839058a785169623c51cdd52343be326fcad06b032f5c8097d9f79bafcf7f2
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=HIUR
+Downloaded: 2026-12-30T11:59:38Z
+SHA256: a07da8831066d882138b722b7abe8b5f8ee47024cf7b836b875cd6f54d0036fc
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IDUR
+Downloaded: 2026-12-30T11:59:39Z
+SHA256: 16732efa4923afaa368016afb3dcd04fb233931f1d0d48bce588069fbaf2bebb
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ILUR
+Downloaded: 2026-12-30T11:59:41Z
+SHA256: bf2731254caa0017d69a33adffe2fda2eab6cd24cb12fc9607ef3ccc5b8cda13
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=INUR
+Downloaded: 2026-12-30T11:59:42Z
+SHA256: 0d60a9755b409c7482839c4e51564d09e26f441c7026dfbb4b34b95b53ed514b
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IAUR
+Downloaded: 2026-12-30T11:59:43Z
+SHA256: 8faec264e02e4260b0fb415069683c2bf1b48be4cecc9232881ccfad38508c70
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=KSUR
+Downloaded: 2026-12-30T11:59:46Z
+SHA256: 039479762b1cd071fff1b47d0a49efbcb9593ead52a5d7935d32b6a4ca78f33a
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=KYUR
+Downloaded: 2026-12-30T11:59:49Z
+SHA256: 8dd227aeb89dca636288dc96aa1d928e7ba1fb0958ca5c99efd4640a0b88c7e4
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LAUR
+Downloaded: 2026-12-30T11:59:51Z
+SHA256: d4d1c840bd1934689d5283ca23982e23e3398aae90fcad366051a79fbb9a20fc
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MEUR
+Downloaded: 2026-12-30T11:59:55Z
+SHA256: 770aed5c82adb5a678a96920cffd7048480d66025ca690945cdf254049e4a386
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MDUR
+Downloaded: 2026-12-30T11:59:56Z
+SHA256: dad1e966dae04c71144f766e4d1a1dc2de91517b3499677513d286bf9a0fad02
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MAUR
+Downloaded: 2026-12-30T11:59:59Z
+SHA256: 21e7bed7e23827a9912425bb6c0846a65f0db5a6629033ddcfc12c67a68c7e1f
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MIUR
+Downloaded: 2026-12-30T12:00:02Z
+SHA256: a69056f69768a41e2c4061e021d93b0523e3690c667f4536e33992a5cd8ce261
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MNUR
+Downloaded: 2026-12-30T12:00:06Z
+SHA256: ebdf58e5126bf64c4ebe9870090f8f30ee5ce38508bea5e228c13aaf7c944db4
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MSUR
+Downloaded: 2026-12-30T12:00:08Z
+SHA256: 4fd2912cfe2cd10c0e28545271496ca80a5b3c257f4cc3a2231e840ec12608df
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MOUR
+Downloaded: 2026-12-30T12:00:10Z
+SHA256: 47d62b81d18d78c0a71dcec1853d13627e56323be9cfafe879b5f109fd33aaf5
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MTUR
+Downloaded: 2026-12-30T12:00:13Z
+SHA256: a5822ec0216c73cf93ced38318b0fc0d2ef21a73bc6cb6976be6749657724dd1
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NEUR
+Downloaded: 2026-12-30T12:00:17Z
+SHA256: fc0f491cfe25eb845c280128cf974edb870b0dc06f3c4c110e3761230c52e106
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NVUR
+Downloaded: 2026-12-30T12:00:19Z
+SHA256: 8ef795352e8b20795d64bfa727c35fb60d0f31a70eba7047281caa7060d2c594
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NHUR
+Downloaded: 2026-12-30T12:00:21Z
+SHA256: 73aba76a3ccc8522a4f3f9c1d4607d61d5eacdaa20d3278f1864f9ce6f3b9641
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NJUR
+Downloaded: 2026-12-30T12:00:23Z
+SHA256: 6a3b322d559f7e87ce2773a24635c3b01cdb40070ec1d35ebbf9ec48e2d6a303
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NMUR
+Downloaded: 2026-12-30T12:00:25Z
+SHA256: 75d9071da0f02202447f5867c1cfc05e076d41f8d5788089cf92fb904d474e10
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NYUR
+Downloaded: 2026-12-30T12:00:28Z
+SHA256: ae0b274f9d5b43eaefaee8ac2ac76139c4910abb408cc2a78e27ff499a83bd55
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NCUR
+Downloaded: 2026-12-30T12:00:32Z
+SHA256: c5b4f77900219dd43d3de9401fe6ee48e7b00a96d26d833ab7758aa731c7a1b9
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NDUR
+Downloaded: 2026-12-30T12:00:35Z
+SHA256: 89679cc437265fee33183e224f2ff04552b4f887cc00824130c3f4dc43ebbd6a
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OHUR
+Downloaded: 2026-12-30T12:00:38Z
+SHA256: 7a3c0b96007146cf8591d58eff6bce4f87963084a37d66a3c5bbde9fbaacbe48
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=OKUR
+Downloaded: 2026-12-30T12:00:42Z
+SHA256: 644b9802f0fb05ed11d778a481caff1c70092b0574655158a25b9bde7a1caa3e
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ORUR
+Downloaded: 2026-12-30T12:00:43Z
+SHA256: 6bd446faab015f2e1926f55bdb08e102fef584cde64e7eaf99e430518786e89c
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAUR
+Downloaded: 2026-12-30T12:00:44Z
+SHA256: 7e8a739e0756bfff6531771999620b6d139f16a4fa92599a001ce62e6b7391c0
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIUR
+Downloaded: 2026-12-30T12:00:46Z
+SHA256: 5e3ec2a96b1aa5147b8693d6af584a72b6115151f2b546aeec54baa4bff864f5
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SCUR
+Downloaded: 2026-12-30T12:00:48Z
+SHA256: c751b7d5ee9c956a74fd65a2c6604ecc1b36c4aa17df1ff94e0c189cb73ab1d2
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SDUR
+Downloaded: 2026-12-30T12:00:51Z
+SHA256: e8a8a06d9d2d2627be4e865563b1e678b71791801ea170f613fff0019c8f38fa
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TNUR
+Downloaded: 2026-12-30T12:00:52Z
+SHA256: b9d0033c3b740969a1cb7f3a49b69aa4b21353c31cab7f188f4a30e3458ba00b
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TXUR
+Downloaded: 2026-12-30T12:00:53Z
+SHA256: 3b0ae85b8b802da55f38d863504c2a2c2a06fff9b260947fee46897efdd9aecf
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UTUR
+Downloaded: 2026-12-30T12:00:55Z
+SHA256: bcdeed2c14429bac7431c7ca1608005ba450711dc8254cc6a00779469e762911
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VTUR
+Downloaded: 2026-12-30T12:00:56Z
+SHA256: 3a3ad73316b1b4297579e57205b97db37c532ded49b7fff66db0334fdfafc607
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VAUR
+Downloaded: 2026-12-30T12:01:00Z
+SHA256: 0fa8f151d90a92719b3c15cb370e985871eca7e7ec1d3f92128c0396b873823c
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WAUR
+Downloaded: 2026-12-30T12:01:02Z
+SHA256: f3f8b82881ab36563860b0481ea66064c8e2fffa2fb78e2287416006fe2ebb04
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WVUR
+Downloaded: 2026-12-30T12:01:05Z
+SHA256: 261c67e864be369e5899f42f87b27f8081858f4ded490430b1befbbba948868d
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WIUR
+Downloaded: 2026-12-30T12:01:06Z
+SHA256: ebc38de9855a4db697c3881f78b23e951059efdac358ec9ed5fecfea038359b1
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WYUR
+Downloaded: 2026-12-30T12:01:08Z
+SHA256: c191b10fc2aba07165408500751def659addbcb2949386b30a5dc533e35d5b86
+
+Note: BLS Local Area Unemployment Statistics, state unemployment rate, seasonally adjusted, monthly, served by FRED (series <ST>UR).

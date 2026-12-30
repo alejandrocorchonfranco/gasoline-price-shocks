@@ -10,7 +10,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] B1 House 1976–2024 (2026 pendiente de decisión del usuario): descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
 [x] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [x] B3 Exposición E1–E4 y covariables de confusión
-[ ] B4 Controles BLS LAUS y BEA reales
+[x] B4 Controles BLS LAUS y BEA reales
 [ ] B5 SPR real
 [ ] B6 Panel, codebook, xlsx e informe de validación
 
@@ -67,3 +67,8 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - El car alone real de NY es 0,568, frente al 0,657 escrito a mano en el código antiguo.
   - Desviación del plan: las estadísticas del Clerk de 1976 son un PDF escaneado sin texto. Para el partidismo base se usa el voto republicano a la Cámara en 1976 (rep_share_1976) en lugar del voto presidencial.
   - El SAEMP25 del BEA no está en descarga masiva; en su lugar se usan las ganancias del sector petróleo y gas de SAINC5S.
+- 2026-12-30 B4 hecha. code/R/04_controls.R genera data/clean/state_controls.csv (estado × año electoral, 1976–2026).
+  - Desempleo: BLS LAUS desestacionalizado, octubre del año electoral (la semana de la encuesta es anterior a la votación), con variación a 12 y 48 meses. Se descarga desde FRED (series <ST>UR) porque download.bls.gov exige un User-Agent con email y no se ha usado el del usuario.
+  - Renta: crecimiento real de la renta personal per cápita del BEA SAINC1, deflactada con el CPI-U, en el año electoral y en el anterior. 2026 aún no está publicado.
+  - Inflación regional: CPI-U de la región Census, variación interanual de septiembre u octubre. Antes de 1987 la serie es bimestral o trimestral, pero uno de esos dos meses siempre está.
+  - Sustituye los controles simulados (media nacional más ruido) del código rechazado.
