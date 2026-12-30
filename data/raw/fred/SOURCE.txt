@@ -1,0 +1,28 @@
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU000074714
+Downloaded: 2026-12-30T11:32:25Z
+SHA256: 4e7933a6c0267c0b3bf4c4103a02d36480c96a418e75d9c81f85d428a76447e3
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL
+Downloaded: 2026-12-30T11:32:28Z
+SHA256: 4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0100SA0
+Downloaded: 2026-12-30T11:32:32Z
+SHA256: adef54543183f79569eba5761358516e3c8c4cbdc19e1986f44e29f898319e46
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0200SA0
+Downloaded: 2026-12-30T11:32:35Z
+SHA256: 3949afa4851e6275910aa29c39b100772314aa28932ca077a7328ceba472b22b
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0300SA0
+Downloaded: 2026-12-30T11:32:38Z
+SHA256: d03ea20b11ad187e4f78ac7cce99fdc702fcadec8a97ad3883541e1775d2cc8e
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0400SA0
+Downloaded: 2026-12-30T11:32:40Z
+SHA256: 80779da2d45f428a445ccf1f8c180b27774eb8ba9dc2f984443d7d499fac5792
+
+URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW
+Downloaded: 2026-12-30T11:32:44Z
+SHA256: 7fb170fa60ad9a65df5fe42425c9b67397774378499776be2228fc4f963a11a0
+

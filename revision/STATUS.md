@@ -7,8 +7,8 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
 
 ## Fase B: datos
-[~] B1 (2026-12-30) House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
-[ ] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
+[!] B1 (2026-12-30) House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
+[~] B2 (2026-12-30) Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [ ] B3 Exposición E1–E4 y covariables de confusión
 [ ] B4 Controles BLS LAUS y BEA reales
 [ ] B5 SPR real
@@ -41,3 +41,5 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 - 2026-12-26 A1 (parcial): entorno 'gasoline-price-shocks' creado con los 15 hosts; esta sesión ya lo usa. R 4.3.3, texlive, latexmk y latexdiff instalados por apt. Paquetes R: apt para data.table, readxl, httr2, jsonlite, marginaleffects, ggplot2, patchwork, sandwich, lmtest, renv, testthat y writexl; CRAN para fixest, modelsummary y fwildclusterboot.
 - Claves: el usuario no tiene cuentas y no se crean en su nombre. BEA se descarga por bulk (apps.bea.gov/regional/zip/SAINC.zip, sin clave). La API de Census exige clave, así que el ACS se descarga del summary file masivo de www2.census.gov (sin clave). EIA (XLS), FRED (CSV) y BLS (API v1, o download.bls.gov) no necesitan clave.
 - 2026-12-30 A1 terminada. Setup script guardado en el entorno 'gasoline-price-shocks' (aprobado por el usuario). Queda sin probar hasta que arranque una sesión nueva en ese entorno. fwildclusterboot 0.14.3 y summclust se instalan desde GitHub (s3alfisc) porque ya no están en CRAN. Versiones en code/R/PACKAGE_VERSIONS.txt. El renv.lock se generará en C4, cuando exista el código R (renv::snapshot detecta los paquetes usados).
+- 2026-12-30 B1 BLOQUEADA. dataverse.harvard.edu devuelve 429 a todas las peticiones (6 intentos en unos 21 minutos). El clasificador de permisos rechazó descargar la réplica de MEDSL de TidyTuesday (1976–2022) y las estadísticas del Clerk (2024, 2022). Necesita autorización del usuario. 2026 no está publicado ni en MEDSL (llega a 2024) ni en el Clerk (solo statistics2024.pdf).
+- 2026-12-30 B2 (parcial): descargados los XLS semanales de EIA (nacional y PADD R10–R50), el SPR de EIA y, de FRED, APU000074714, CPIAUCSL, el CPI regional (CUUR0100–0400SA0) y GASREGW. Cada carpeta tiene su SOURCE.txt. Pendientes: SEDS estatal, FHWA MF-121T y la limpieza en R.

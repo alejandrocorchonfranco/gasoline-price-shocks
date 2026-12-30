@@ -1,0 +1,24 @@
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_NUS_W.xls
+Downloaded: 2026-12-30T11:32:23Z
+SHA256: f5fede15d3748488b0005388c05f63cd163a2f04ff1f92a2908b2af2fcf708e5
+
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R10_W.xls
+Downloaded: 2026-12-30T11:32:23Z
+SHA256: 4acb0670311f0e2fe749f21cf3234ae6b86e187afde77b41b7286e5e3a9ce041
+
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R20_W.xls
+Downloaded: 2026-12-30T11:32:23Z
+SHA256: 797831426126f92a7b27f94b57ce6969b9c4b019a58a71cd7222161157bbf450
+
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R30_W.xls
+Downloaded: 2026-12-30T11:32:23Z
+SHA256: 58d077a645cff1544907313c8fd07672986b5d696fe79eb0a85df7695ee15352
+
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R40_W.xls
+Downloaded: 2026-12-30T11:32:24Z
+SHA256: e53d5e52dfd51c25ddaf7e55ac497a5a20b120e2d6d95a1fa1f68f1b3439815b
+
+URL: https://www.eia.gov/dnav/pet/xls/PET_PRI_GND_DCUS_R50_W.xls
+Downloaded: 2026-12-30T11:32:24Z
+SHA256: b9852f195acfad6fdff556d38d4e243baf0d17db4e76aaa904ea8b8b44c0ee23
+

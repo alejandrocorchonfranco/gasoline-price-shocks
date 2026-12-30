@@ -1,0 +1,4 @@
+URL: https://www.eia.gov/dnav/pet/xls/PET_STOC_WSTK_DCU_NUS_W.xls
+Downloaded: 2026-12-30T11:32:24Z
+SHA256: 77c01bc204c90dde67801f7c96650f5fb0750866a4281e2fd589dfecd0d8b3e7
+
