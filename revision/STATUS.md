@@ -7,7 +7,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 [x] A2 revision/REVIEWS.md con la carta y los comentarios (§9)
 
 ## Fase B: datos
-[ ] B1 House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
+[~] B1 (2026-12-30) House 1976–2026: descarga, limpieza y versiones (a), (b) y (c) del ΔV, con tests
 [ ] B2 Precios de gasolina: EIA semanal, PADD, BLS anterior a 1990, SEDS estatal, impuestos FHWA y CPI
 [ ] B3 Exposición E1–E4 y covariables de confusión
 [ ] B4 Controles BLS LAUS y BEA reales
