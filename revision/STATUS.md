@@ -17,7 +17,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 ## Fase C: econometría
 [x] C1 ANALYSIS_PLAN.md (commit antes de estimar)
 [x] C2a Modelo de referencia, PADD con efecto principal y variación estatal
-[ ] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
+[x] C2b Robustez: confusores, E2–E4, versiones del ΔV y leave-one-election-out
 [ ] C2c Inferencia: wild bootstrap, aleatorización, test de igualdad y MDE
 [ ] C2d Curva de especificación
 [ ] C3 Tablas, macros.tex, figuras y RESULTS_MEMO.md → PUNTO DE CONTROL CON EL USUARIO
@@ -105,3 +105,16 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Presidenciales: todo es nulo. M1 +0,0003 (p = 0,95); M3 −0,048 (p = 0,63); M3b, interacción +0,022 (p = 0,10).
   - Ningún resultado es compatible con un castigo al presidente por la gasolina. El θ positivo de M3 en midterms no se ajusta a la teoría. Puede deberse a que el precio relativo del estado sube con los impuestos estatales o con los shocks de los estados productores. La robustez de C2b (excluir productores, región × año, tendencias) y la aleatorización de C2c dirán si aguanta. El preferido no cambia: los criterios son previos.
   - Desviación de nombres: estimación principal en 07_main.R. La curva de especificación irá en 10_spec_curve.R, no en 07.
+- 2026-12-30 C2b hecha con code/R/08_robustness.R; resultados en output/estimates/robustness.csv (103 filas más leave-one-out).
+  - **M3 en midterms:** el signo es positivo en las 21 variantes (0,15 a 0,38).
+    - Es significativo al 5 % en la mayoría: año × cada covariable salvo south, tendencias, sin productores, E3 × partido, ponderado, sin controles, subidas en la asimetría.
+    - Pierde significación con year × south (0,18; p = 0,13), con todas las covariables (0,18; p = 0,14), con región × año (0,22; p = 0,13) y con el control de impuestos (0,20; p = 0,17; solo 6 ciclos con datos FHWA). En la versión (b) queda en 0,15 (p = 0,06) y en la (c), por distrito, en 0,08 (p = 0,25).
+    - Leave-one-out: entre 0,22 y 0,35; p máximo 0,06.
+    - Conclusión: el efecto positivo es estable en el signo, pero frágil cuando se compara solo dentro de cada región: los efectos fijos de región o Sur × año lo reducen a ≈ 0,2.
+  - **M1 en midterms:** β es positivo en todas las variantes (0,002 a 0,020).
+    - Casi siempre es no significativo.
+    - Sale significativo al excluir productores (0,012; p = 0,005), ponderado por votos (0,012; p = 0,004) y con la versión (c) por distrito (0,013; p < 0,001).
+    - Asimetría: subidas +0,013 (p = 0,11), bajadas −0,014 (p = 0,26).
+    - Con 2026: 0,0057 (p = 0,24).
+  - **Presidenciales:** todo nulo y en torno a cero, salvo E2 (0,006; p = 0,049), las subidas en M1 (0,008; p = 0,04) y la versión (c) en M1. Ninguno es negativo y significativo.
+  - **Para el memo:** ninguna de las 103 estimaciones apoya el castigo, que exige un signo negativo. Donde hay señal, el signo es el contrario: con la gasolina cara, el partido del presidente obtiene un resultado algo mejor en los estados más expuestos o donde el precio sube más. La inferencia de C2c decidirá si esto sobrevive con pocos ciclos.
