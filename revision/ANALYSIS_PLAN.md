@@ -142,3 +142,6 @@ para cada muestra.
 4. Muestra conjunta de midterms y presidenciales, y re-estimación de M1 con la codificación antigua del swing.
 
 El modelo principal del texto pasa a ser M1 (gradiente por exposición), porque contrasta directamente la teoría del bolsillo. M3 sigue en el texto principal.
+
+
+**31/12/2026, después de ver resultados** (code/R/13_symmetry.R). Regresiones nacionales por tipo de elección con controles, contraste de igualdad y pruebas de sensibilidad. Son la evidencia principal de `output/.tex`, que recupera la pregunta original. La versión crítica con la teoría del bolsillo está en `output/version_pocketbook/`.

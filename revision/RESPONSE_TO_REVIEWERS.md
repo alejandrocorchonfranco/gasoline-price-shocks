@@ -1,14 +1,14 @@
 # Response to the reviewer (APR-26-094)
 
-The data and the analysis were rebuilt from official sources. In doing so I found that the earlier version coded the dependent variable incorrectly when the presidency changed hands. Its main result was produced by that coding (Results, "Robustness"). The paper now makes a different argument.
+The question of the paper is unchanged: do voters punish expensive gasoline, and do midterms show that accountability? The data were rebuilt from official sources. In doing so I found that the earlier version coded the dependent variable incorrectly when the presidency changed hands. The state-level estimates of -0.030 and -0.027 came from that coding. The evidence of punishment is now national, and the state models are used to study the mechanism.
 
 | Comment | What changed | Where |
 |---|---|---|
-| 1. Theory: why gasoline, and why blame the government? | Gasoline differs in visibility and limited adjustment, and the two features give different predictions. Regional inflation is a control. The paper now tests the pocketbook mechanism. | Section 2.1, 2.3; Section 3.1 |
-| 2. Multilevel attribution | The object of blame is defined as the president's party. The multilevel literature is discussed. The paper does not test blame directed at state governments. | Section 2.2 |
-| 3. Causal language and endogeneity | Estimates are described as associations. Omitted variables, regional shocks and reverse causality are discussed, as is what year fixed effects cannot show. | Section 3.4 |
-| 4. Acronyms, notation, editing | Every symbol and acronym is defined at first use. The 0.80 cutoff is gone: no state is excluded for the size of its swing. | Section 3 |
-| 5. Exposure captures other state traits | Exposure is now fuel spending over income in 1976. Eight state traits are interacted with election year, one by one and jointly. Region-by-year effects and three other exposure measures are added. | Tables A2 to A4 |
-| 6. Interaction without main effects | The text explains that the fixed effects absorb both main effects. The regional model, where the price varies within years, now includes its main effect. Marginal effects are plotted. | Section 3.2; Table A1; Figure A2 |
+| 1. Theory: why gasoline, and why blame the government? | Gasoline differs in visibility and limited adjustment. Unemployment, income and inflation are controls. | Sections 2.1, 2.3, 4.3 |
+| 2. Multilevel attribution | The object of blame is defined as the president's party, and the multilevel literature is discussed. Blame directed at state governments is not tested. | Section 2.2 |
+| 3. Causal language and endogeneity | Estimates are described as associations. The wider economy, state differences and reverse causality are discussed. | Sections 3.3, 4.3 |
+| 4. Acronyms, notation, editing | Symbols and acronyms are defined at first use. No state is excluded for the size of its swing. | Section 3 |
+| 5. Exposure captures other state traits | Exposure is now fuel spending over income in 1976. State traits are interacted with election year, one by one and jointly. | Tables A2 to A4 |
+| 6. Interaction without main effects | The main effect of the national price is estimated directly in equation (2). The text explains why fixed effects absorb it in the state models. Marginal effects are plotted. | Sections 3.2, 4.1; Figure A2 |
 
-The analysis of the Strategic Petroleum Reserve was removed because it does not bear on the argument.
+The analysis of the Strategic Petroleum Reserve was removed because it does not bear on the question.

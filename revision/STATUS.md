@@ -160,3 +160,4 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
 - `12_edge.R` añadido. Pipeline completo ejecutado y 10 tests en verde.
 - C4 hecho (`code/legacy/`). Hechos también la respuesta al revisor, la comprobación de referencias, el diff y el PDF.
 - Pendiente del usuario: elegir revista, leer entero Kim y Yang (2022) y comprobar Harbridge et al. (2016).
+- A petición del usuario, `output/.tex` vuelve a su pregunta: castigo a la gasolina cara y accountability en midterms. La versión anterior queda en `output/version_pocketbook/`.

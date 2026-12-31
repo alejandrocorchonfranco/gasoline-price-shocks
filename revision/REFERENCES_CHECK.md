@@ -20,7 +20,7 @@
 | de Benedictis-Kessner y Warshaw 2020 | El partido del presidente responde por la economía en casi todos los niveles | Resumen (Crossref) |
 | Ebeid y Rodden 2006 | Vínculo débil en estados de recursos naturales y agrícolas | Resumen (Crossref) |
 | Fiorina 1981; Lewis-Beck 1988 | Voto retrospectivo, cita general | Existencia, editorial y año confirmados por reseñas en Crossref |
-| Fowler y Montagnes 2015 | El efecto debería ser mayor donde más interesa el fútbol y ocurre lo contrario | Resumen (Crossref) |
+| Fowler y Montagnes 2015 (solo en `output/version_pocketbook`) | El efecto debería ser mayor donde más interesa el fútbol y ocurre lo contrario | Resumen (Crossref) |
 | Gupta, Pierdzioch y Tiwari 2025 | Relación no lineal con la aprobación; lectura de bolsillo | Resumen (Crossref) |
 | Harbridge, Krosnick y Wooldridge 2016 | Relacionan gasolina y aprobación y preguntan por el mecanismo | Título y fuentes secundarias. **Compruébala.** Crossref da pp. 260–289 y otros artículos citan pp. 246–275, así que va sin páginas |
 | Healy y Malhotra 2010 | Solo hay castigo por tornados si no hay declaración de desastre | Resumen (Crossref) |
