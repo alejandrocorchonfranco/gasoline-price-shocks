@@ -1,6 +1,6 @@
 # Validación de datos
 
-Generado por `code/R/06_validation.R` el 30/12/2026.
+Generado por `code/R/06_validation.R` el 31/12/2026.
 
 ## 1. Distritos por año
 

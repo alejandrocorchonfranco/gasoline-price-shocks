@@ -134,4 +134,11 @@ para cada muestra.
 
 ## 10. Desviaciones
 
-Ninguna por ahora.
+**31/12/2026, después de ver los resultados de C2–C3** (code/R/12_edge.R). El usuario pidió reorientar el paper hacia el cuestionamiento de la literatura. Se añaden cuatro análisis que no estaban en el plan, y el paper lo dice:
+
+1. Asociación nacional entre el precio y el swing del partido del presidente (T = 11 y 12). Los efectos fijos de año la absorben en M1 y M3, así que esos modelos no permiten decir que no haya castigo nacional.
+2. Interacción del precio nacional con el tiempo de trayecto al trabajo, para comparar con Kim y Yang (2022).
+3. Gradiente esperado si la asociación nacional se debiera solo al coste: pendiente nacional × coeficiente de variación de E. Toma la pendiente nacional como conocida.
+4. Muestra conjunta de midterms y presidenciales, y re-estimación de M1 con la codificación antigua del swing.
+
+El modelo principal del texto pasa a ser M1 (gradiente por exposición), porque contrasta directamente la teoría del bolsillo. M3 sigue en el texto principal.

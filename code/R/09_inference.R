@@ -2,15 +2,17 @@
 # Output: output/estimates/inference.csv, output/estimates/equality.csv
 
 suppressPackageStartupMessages({ library(data.table); library(fixest); library(fwildclusterboot) })
-set.seed(20261230); dqrng::dqset.seed(20261230)
+setDTthreads(1); setFixest_nthreads(1); setFixest_notes(FALSE)   # one core per cell; cells run in parallel
 P <- fread("data/clean/panel_state.csv")[year <= 2024]
 P[, gas := bls_6m_real - mean(bls_6m_real), by = sample]
 P[, `:=`(dlnP = log(gas_state_real) - log(gas_state_real_lag4), gasE3 = gas * E3)]
 X <- "d_unemp_12m + inc_growth + infl_reg_12m"
 B <- 9999
 key <- c(M1 = "gasE3", M3 = "dlnP")
-out <- list()
-for (s in c("midterm", "presidential")) for (m in names(key)) {
+cells <- CJ(s = c("midterm", "presidential"), m = names(key), sorted = FALSE)
+out <- parallel::mclapply(seq_len(nrow(cells)), mc.cores = min(4, parallel::detectCores()), mc.set.seed = FALSE, FUN = function(ci) {
+  s <- cells$s[ci]; m <- cells$m[ci]
+  set.seed(20261230 + ci); dqrng::dqset.seed(20261230 + ci)      # reproducible whatever the core count
   d <- P[sample == s]; k <- key[[m]]
   fml <- as.formula(sprintf("swing_a ~ %s + %s | state_po + year", k, X))
   fit <- feols(fml, d, cluster = ~state_po)
@@ -32,15 +34,15 @@ for (s in c("midterm", "presidential")) for (m in names(key)) {
     }
     tperm[i] <- tstat(feols(fml, dp, cluster = ~state_po, notes = FALSE))[[k]]
   }
-  out[[length(out) + 1]] <- data.table(sample = s, model = m, term = k, est = b,
+  data.table(sample = s, model = m, term = k, est = b,
     se_state = se_c, p_state = pvalue(fit)[[k]],
     se_twoway = se_2w, p_twoway = 2 * pt(-abs(b / se_2w), df = uniqueN(d$year) - 1),
     p_wcb = bt$p_val, ci_wcb_lo = bt$conf_int[1], ci_wcb_hi = bt$conf_int[2],
     p_ri = mean(abs(tperm) >= abs(t0)), n = nobs(fit), n_years = uniqueN(d$year),
     mde_state = 2.80 * se_c, mde_wcb = 2.80 * (bt$conf_int[2] - bt$conf_int[1]) / (2 * 1.96),
     sd_within_year = d[, sd(get(k) - ave(get(k), year))])
-  message(s, " ", m, " done")
-}
+})
+stopifnot(all(vapply(out, is.data.table, TRUE)))
 I <- rbindlist(out); fwrite(I, "output/estimates/inference.csv")
 
 # Equality test: stacked model, everything interacted with election type.

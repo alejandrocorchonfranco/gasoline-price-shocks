@@ -2,7 +2,7 @@
 
 Every clean file is produced by `Rscript code/R/00_run_all.R` from the files in `data/raw/`. Each raw folder has a `SOURCE.txt` with URL, download date and SHA-256. Prices in `*_real` columns are 2024 dollars, deflated with the annual-average CPI-U (BLS CPIAUCSL).
 
-The old files `data/panel_main.csv` and `data/weekly_energy.csv` come from the rejected version and are not used.
+The files in `code/legacy/` come from the rejected version and are not used.
 
 ## data/clean/panel_state.csv — state × election year
 

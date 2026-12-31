@@ -124,7 +124,7 @@ write_booktabs(TA1, "output/tables/tableA1_robustness.tex")
 # Exposure measures and windows (M1 only).
 ew <- R[model == "M1" & (grepl("^exposure|^window|asymmetry|2026", check) | check == "baseline")]
 ew[, lab := fcase(check == "baseline", "Baseline: $E_3$, May–Oct BLS price",
-                  check == "exposure E1", "$E_1$: commuting index of the original paper",
+                  check == "exposure E1", "$E_1$: composite automobile-dependence index",
                   check == "exposure E2", "$E_2$: gallons per person, 1976",
                   check == "exposure E4", "$E_4$: first principal component",
                   check == "window bls_3m_real", "Aug–Oct BLS price", check == "window bls_oct_real", "October BLS price",
@@ -201,7 +201,7 @@ p1b <- ggplot(w[!is.na(spr_kb)], aes(as.Date(date), spr_kb / 1000)) + vl() + geo
 p1c <- ggplot(wg[!is.na(spread)], aes(as.Date(date), spread)) + vl() + geom_hline(yintercept = 0, linewidth = 0.25) +
   geom_line(linewidth = 0.3, colour = "#c0504d") + xl + labs(x = NULL, y = "PADD 5 minus\nPADD 3 ($/gal)") + th
 fig1 <- p1a / p1b / p1c
-ggsave("Figures/Figure1.pdf", fig1, width = 7, height = 6.5, device = cairo_pdf); ggsave("Figures/Figure1.png", fig1, width = 7, height = 6.5, dpi = 300)
+ggsave("Figures/FigureA3_context.pdf", fig1, width = 7, height = 6.5, device = cairo_pdf); ggsave("Figures/FigureA3_context.png", fig1, width = 7, height = 6.5, dpi = 300)
 
 # ── Figure 2: marginal effects over E_s ──────────────────────────────────────
 eg <- seq(min(ex$E3), max(ex$E3), length.out = 60)
@@ -221,7 +221,7 @@ fig2 <- ggplot(me, aes(E, 100 * est)) + geom_hline(yintercept = 0, linewidth = 0
   geom_rug(data = ex, aes(x = E3), inherit.aes = FALSE, linewidth = 0.2, colour = "grey50") +
   facet_grid(sample ~ panel) + labs(x = "Exposure $E_s$: gasoline spending share of income, 1976 (standardized)" |> gsub(pattern = "\\$E_s\\$", replacement = "E"),
                                      y = "Effect on incumbent-party swing (points)") + th
-ggsave("Figures/Figure2.pdf", fig2, width = 7.5, height = 5.2, device = cairo_pdf); ggsave("Figures/Figure2.png", fig2, width = 7.5, height = 5.2, dpi = 300)
+ggsave("Figures/FigureA2_marginal.pdf", fig2, width = 7.5, height = 5.2, device = cairo_pdf); ggsave("Figures/FigureA2_marginal.png", fig2, width = 7.5, height = 5.2, dpi = 300)
 
 # ── Figure 3: year-by-year slopes of the swing on exposure against the price ─
 ys <- P[, { m <- lm(swing_a ~ E3, .SD); .(slope = coef(m)[2], se = sqrt(vcov(m)[2, 2]), gas = bls_6m_real[1]) }, by = .(sample, year)]
@@ -231,7 +231,7 @@ f3p <- ggplot(ys, aes(gas, 100 * slope)) + geom_hline(yintercept = 0, linewidth 
   geom_pointrange(aes(ymin = 100 * (slope - 1.96 * se), ymax = 100 * (slope + 1.96 * se)), colour = "#2a6fb0", size = 0.25) +
   geom_text(aes(label = year), size = 2.4, nudge_x = 0.09, hjust = 0, colour = "grey25") + facet_wrap(~sample) + scale_x_continuous(expand = expansion(mult = c(0.04, 0.12))) +
   labs(x = "Gasoline price, May to October (2024 $/gal)", y = "Slope of swing on exposure E\n(points per s.d.)") + th
-ggsave("Figures/Figure3.pdf", f3p, width = 7.5, height = 3.6, device = cairo_pdf); ggsave("Figures/Figure3.png", f3p, width = 7.5, height = 3.6, dpi = 300)
+ggsave("Figures/FigureA4_slopes.pdf", f3p, width = 7.5, height = 3.6, device = cairo_pdf); ggsave("Figures/FigureA4_slopes.png", f3p, width = 7.5, height = 3.6, dpi = 300)
 
 # ── Macros ───────────────────────────────────────────────────────────────────
 g <- function(s, m, v) I[sample == s & model == m][[v]]

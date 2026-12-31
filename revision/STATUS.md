@@ -106,7 +106,7 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
   - Ningún resultado es compatible con un castigo al presidente por la gasolina. El θ positivo de M3 en midterms no se ajusta a la teoría. Puede deberse a que el precio relativo del estado sube con los impuestos estatales o con los shocks de los estados productores. La robustez de C2b (excluir productores, región × año, tendencias) y la aleatorización de C2c dirán si aguanta. El preferido no cambia: los criterios son previos.
   - Desviación de nombres: estimación principal en 07_main.R. La curva de especificación irá en 10_spec_curve.R, no en 07.
 - 2026-12-30 C2b hecha con code/R/08_robustness.R; resultados en output/estimates/robustness.csv (103 filas más leave-one-out).
-  - **M3 en midterms:** el signo es positivo en las 21 variantes (0,15 a 0,38).
+  - **M3 en midterms:** el signo es positivo en las 21 variantes (0,08 a 0,38).
     - Es significativo al 5 % en la mayoría: año × cada covariable salvo south, tendencias, sin productores, E3 × partido, ponderado, sin controles, subidas en la asimetría.
     - Pierde significación con year × south (0,18; p = 0,13), con todas las covariables (0,18; p = 0,14), con región × año (0,22; p = 0,13) y con el control de impuestos (0,20; p = 0,17; solo 6 ciclos con datos FHWA). En la versión (b) queda en 0,15 (p = 0,06) y en la (c), por distrito, en 0,08 (p = 0,25).
     - Leave-one-out: entre 0,22 y 0,35; p máximo 0,06.
@@ -153,3 +153,10 @@ Leyenda: [ ] pendiente · [~] en curso · [x] hecha · [!] bloqueada
     - las tablas compilan con pdflatex.
   - 00_run_all.R incluye ya los pasos 07 a 11.
   - **PUNTO DE CONTROL:** loop parado a la espera de que el usuario valide el modelo y el enfoque y diga la revista.
+
+## 31/12/2026: fase D
+
+- Paper reescrito con la tesis invertida: la asociación nacional existe, falta el gradiente por exposición.
+- `12_edge.R` añadido. Pipeline completo ejecutado y 10 tests en verde.
+- C4 hecho (`code/legacy/`). Hechos también la respuesta al revisor, la comprobación de referencias, el diff y el PDF.
+- Pendiente del usuario: elegir revista, leer entero Kim y Yang (2022) y comprobar Harbridge et al. (2016).

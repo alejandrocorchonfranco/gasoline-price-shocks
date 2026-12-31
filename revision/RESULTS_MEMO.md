@@ -1,5 +1,13 @@
 # Memo de resultados (fase C)
 
+> **Corrección del 31/12/2026. Prevalece sobre lo que sigue.**
+> - La sección 1 decía de más. Los modelos llevan efectos fijos de año, que absorben cualquier castigo común a todo el país. Solo muestran que el castigo no es mayor donde la gasolina pesa más.
+> - A nivel nacional sí hay asociación negativa: −1,89 puntos por dólar en presidenciales (p de permutación = 0,003), −1,94 en midterms (p = 0,17) y −1,91 en conjunto (p = 0,008).
+> - Un MDE de 1,3 puntos no basta para descartar un gradiente pequeño. Si el castigo fuera proporcional al gasto, el gradiente esperado sería de −0,42. La muestra conjunta lo descarta (β = +0,27; p = 0,016), las midterms solas también (p = 0,035) y las presidenciales solas no (p = 0,31).
+> - Con tiempo de trayecto, el signo es negativo y no significativo (−0,38; p = 0,16). No refuta a Kim y Yang (2022).
+> - Confirmado con los datos nuevos: la codificación antigua del swing produce por sí sola −2,37 y −2,89 puntos, muy significativos.
+> - Las cifras vigentes están en `output/estimates/edge.csv`.
+
 30/12/2026. Todas las cifras salen de `output/estimates/*.csv` y `output/macros.tex`. Para reproducirlas: `Rscript code/R/00_run_all.R`.
 
 ## 1. Conclusión
